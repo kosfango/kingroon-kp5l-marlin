@@ -1,6 +1,8 @@
-﻿# Kingroon KP5L · Marlin 2.1.3 TFT2
+# Kingroon KP5L · Marlin 2.1.3 TFT2
 
-[**Download firmware**](https://github.com/kosfango/kingroon-kp5l-marlin/releases/latest) · [Инструкция на русском](README.ru.md) · [Build from source](#build-from-source) · [GPL v3](LICENSE)
+> **No BLTouch?** Use the [separate Z-min release · EN / RU](https://github.com/kosfango/kingroon-kp5l-marlin/releases/tag/v2.1.3-tft2-zmin) and [its source branch](https://github.com/kosfango/kingroon-kp5l-marlin/tree/no-bltouch). Requires an active-low physical Z-min switch on PA11. Check M119 before homing. The builds below use BLTouch.
+
+[**Download firmware**](https://github.com/kosfango/kingroon-kp5l-marlin/releases/tag/v2.1.3-tft2) · [Инструкция на русском](README.ru.md) · [Build from source](#build-from-source) · [GPL v3](LICENSE)
 
 Community firmware for the **Kingroon KP5L with a portrait 2.4″ display and BLTouch**. The two packages contain the same printer settings and both languages. Choose the language you want to appear first.
 

@@ -1,6 +1,8 @@
-﻿# Kingroon KP5L · Marlin 2.1.3 TFT2
+# Kingroon KP5L · Marlin 2.1.3 TFT2
 
-[**Скачать прошивку**](https://github.com/kosfango/kingroon-kp5l-marlin/releases/latest) · [English](README.md) · [Сборка из исходников](#сборка-из-исходников)
+> **Без BLTouch?** [Отдельный релиз Z-min · RU / EN](https://github.com/kosfango/kingroon-kp5l-marlin/releases/tag/v2.1.3-tft2-zmin) и [его исходники](https://github.com/kosfango/kingroon-kp5l-marlin/tree/no-bltouch). Только для физического концевика Z-min на PA11 с активным LOW. До парковки проверьте M119. Сборки ниже предназначены для BLTouch.
+
+[**Скачать прошивку**](https://github.com/kosfango/kingroon-kp5l-marlin/releases/tag/v2.1.3-tft2) · [English](README.md) · [Сборка из исходников](#сборка-из-исходников)
 
 Прошивка для **Kingroon KP5L с вертикальным экраном 2,4″ и BLTouch**. Оба варианта содержат два языка и одинаковые настройки принтера.
 
